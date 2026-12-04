@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Survey Form</title>
+  </head>
+ 
+  <body>
+    <h1 id="title">Online Learning Experience</h1> 
+    <p id="description">Thank you for participating in our survey. Your feedback will help us improve the online learning experience.</p>
+    <form id="survey-form">
+    <fieldset>
+      <legend>Personal Information</legend>
+        <label for="name" id="name-label">Name:</label>
+        <input id="name" type="text" name="name" placeholder="Name" required></input>
+        <label for="email" id="email-label">Email:</label>
+        <input id="email" type="email" name="email" required placeholder="example@gmail.com"></input>
+
+        <label for="number" id="number-label">Age(Optional):</label>
+        <input id="number" type="number"min="10" max="100" step="1" placeholder="Age"></input>
+    </fieldset>
+    <fieldset>
+      <legend>Academic Information</legend>
+      <text>What is your preferred learning method?</text>
+      <select id="dropdown" >
+        <option>Online Courses</option>
+        <option>Classroom Learning</option>
+        <option>YouTube Tutorials</option>
+        <option>Books and Documentation</option>
+        <option>Learning by Practising</option>
+      </select>
+    </fieldset>
+    <fieldset>
+      <legend>Learning Habits</legend>
+      <text>How many hours do you spend learning daily?</text>
+      <input type="radio" name="radio" value="hour">Less than 1 hour</input>
+      <input type="radio" name="radio" value="hour">1–2 hours</input>
+      <input type ="radio" name="radio" value="hour">2–4 hours</input>
+      <input type="radio" name="radio" value="hour">More than 4 hours</input>
+    </fieldset>
+    <fieldset>
+      <legend>Learning Experience</legend>
+      <text>How would you rate your learning experience?</text>
+      <select>
+        <option>Excellent</option>
+        <option>Good</option>
+        <option>Average</option>
+        <option>Poor</option>
+      </select>
+    </fieldset>
+    <fieldset>
+      <legend>Feedback and Suggestions</legend>
+      <input type="checkbox" value="yes">Lack of time</input>
+      <input type="checkbox" value="yes">Difficult concepts</input>
+      <input type="checkbox" value="yes ">Lack of resources</input>
+      <input type="checkbox" value="yes">Lack of motivation</input> 
+    </fieldset>
+    <fieldset>
+      <legend>comments</legend>
+      <label>Any comments or suggestions?<label>
+      <textarea></textarea>
+    </fieldset>
+    <button  id="submit" type="submit">submit</button>
+    </form>
+  </body>
+</html>
